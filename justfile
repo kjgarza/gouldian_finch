@@ -41,3 +41,7 @@ clean:
 reset-node:
   rm -rf node_modules
   npm install
+
+# Also remove installed dependencies (frees the most space). Reinstall: just install
+clean-all: clean
+    rm -rf node_modules
