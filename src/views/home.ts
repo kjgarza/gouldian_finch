@@ -1,3 +1,4 @@
+import { APP } from '../config/app'
 import { navigate } from '../router'
 import { ALL_BERLIN_DE, ALL_DE } from '../state'
 import { loadExamAttempts, loadProgress, loadStats } from '../storage'
@@ -59,7 +60,7 @@ export function HomeView(): HTMLElement {
 
   root.innerHTML = `
     <header class="flex min-h-11 items-center justify-between">
-      <span class="font-serif text-[22px] font-medium">Finch</span>
+      <span class="font-serif text-[22px] font-medium">${APP.name}</span>
       <span class="flex items-center gap-4">
         ${streak > 0 ? `
           <span class="flex items-center gap-1.5 font-mono text-xs text-muted">

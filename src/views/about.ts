@@ -1,3 +1,4 @@
+import { APP } from '../config/app'
 import { ALL_BERLIN_DE, ALL_DE } from '../state'
 import { Footer } from '../lib/footer'
 import { author } from '../lib/author'
@@ -12,12 +13,12 @@ export function AboutView(): HTMLElement {
   root.innerHTML = `
     <header class="flex min-h-11 items-center">
       <a href="#/" aria-label="Back to home" class="flex min-h-11 items-center gap-1 font-serif text-[22px] font-medium">
-        <span class="inline-flex rotate-180">${icon('caret-right', { size: 18 })}</span>Finch
+        <span class="inline-flex rotate-180">${icon('caret-right', { size: 18 })}</span>${APP.name}
       </a>
     </header>
 
     <article class="mt-4 flex max-w-prose flex-col gap-4 text-[17px] leading-relaxed">
-      <h1 class="font-serif text-4xl leading-[1.05]">About Finch</h1>
+      <h1 class="font-serif text-4xl leading-[1.05]">About ${APP.name}</h1>
       <p class="text-muted">A small study tool for the German citizenship test (Einbürgerungstest).</p>
 
       <p>
@@ -27,7 +28,7 @@ export function AboutView(): HTMLElement {
       </p>
 
       <p>
-        Finch does that part for you. Each question is a card scheduled with SM-2 (the spaced repetition
+        ${APP.name} does that part for you. Each question is a card scheduled with SM-2 (the spaced repetition
         algorithm behind most flashcard apps): get it right and it comes back later, get it wrong and it
         comes back soon. The three federal topic decks, the ${ALL_BERLIN_DE.length} Berlin questions and a
         term list run on that schedule, and a practice exam in the real 30 + 3 format shows where you stand.
