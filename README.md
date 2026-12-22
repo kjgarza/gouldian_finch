@@ -2,6 +2,10 @@
 
 A modern, mobile-friendly web application to help you prepare for the German naturalization exam (Einbürgerungstest). Features spaced repetition learning, exam simulation, and bilingual support (German/English).
 
+## Change the app name
+
+Edit `name` in `src/config/app.ts` (tagline and description live there too). Storage keys, the `/gouldian_finch/` path, URLs and package and repo names are fixed identifiers and do not follow it. This README, `CITATION.CFF` and the social preview image `public/og-gouldian_finch.png` are not generated from the config.
+
 ## ✨ Features
 
 - **📚 Study Mode**: Spaced repetition learning (SM-2 algorithm) with 20-card batches

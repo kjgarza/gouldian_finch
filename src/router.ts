@@ -1,3 +1,5 @@
+import { APP } from './config/app'
+
 export type Route = '#/' | '#/review' | '#/berlin' | '#/memory' | '#/exam' | '#/browse' | '#/stats' | '#/about'
 
 export interface RouteConfig {
@@ -10,45 +12,45 @@ export interface RouteConfig {
 export const ROUTE_CONFIG: Record<Route, RouteConfig> = {
   '#/': {
     label: 'Home',
-    title: 'Finch - German Naturalization Exam',
+    title: `${APP.name} - ${APP.tagline}`,
     showNav: true,
   },
   '#/review': {
     label: 'Review',
-    title: 'Review Session - Finch',
+    title: `Review Session - ${APP.name}`,
     showNav: false,
     mainClassName: 'main-immersive',
   },
   '#/berlin': {
     label: 'Berlin',
-    title: 'Berlin State Questions - Finch',
+    title: `Berlin State Questions - ${APP.name}`,
     showNav: false,
     mainClassName: 'main-immersive',
   },
   '#/memory': {
     label: 'Terms',
-    title: 'Term Memory - Finch',
+    title: `Term Memory - ${APP.name}`,
     showNav: true,
   },
   '#/exam': {
     label: 'Exam',
-    title: 'Practice Exam - Finch',
+    title: `Practice Exam - ${APP.name}`,
     showNav: false,
     mainClassName: 'main-immersive',
   },
   '#/browse': {
     label: 'Catalogue',
-    title: 'Browse Questions - Finch',
+    title: `Browse Questions - ${APP.name}`,
     showNav: true,
   },
   '#/stats': {
     label: 'Stats',
-    title: 'Statistics - Finch',
+    title: `Statistics - ${APP.name}`,
     showNav: true,
   },
   // No label: reached from the home header, not the tab bar.
   '#/about': {
-    title: 'About - Finch',
+    title: `About - ${APP.name}`,
     showNav: true,
   },
 }
