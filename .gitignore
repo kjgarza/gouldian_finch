@@ -138,10 +138,16 @@ workbox-*.js
 # yarn.lock
 # pnpm-lock.yaml
 docs/
-.claude/
+.claude/*
+!.claude/skills/
+.claude/skills/*
+!.claude/skills/verify/
 CLAUDE.local.md
 
 # local
 .claude/worktrees/
 .claude/settings.local.json
 .DS_Store
+
+# verify skill
+.verify/

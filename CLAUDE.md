@@ -38,6 +38,10 @@ node --import ./tests/register.mjs --test tests/*.test.ts                       
 
 Auto-deployment to GitHub Pages happens via `.github/workflows/deploy.yml` on push to `main`.
 
+## Verification
+
+Run the `verify` skill with `--quick` before a commit (`node .claude/skills/verify/verify.mjs --quick`), and in full before saying work is done (`node .claude/skills/verify/verify.mjs --slug <what-changed>`). Report with its report.md. A state without evidence is not verified. A new route or screen state adds its row to `.claude/skills/verify/states.md` in the same change.
+
 ## Architecture
 
 ### Two Separate TypeScript Compilation Contexts

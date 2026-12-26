@@ -1,0 +1,9 @@
+# Path prefixes whose edits need a verify report.
+src/
+public/
+index.html
+vite.config.ts
+tsconfig.json
+tailwind.config.js
+package.json
+package-lock.json
