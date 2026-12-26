@@ -1,0 +1,9 @@
+{
+  "name": "verify",
+  "private": true,
+  "type": "module",
+  "description": "Verification harness only. Kept out of the app package.json on purpose.",
+  "dependencies": {
+    "playwright": "^1.50.0"
+  }
+}
