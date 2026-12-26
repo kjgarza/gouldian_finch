@@ -67,6 +67,7 @@ async function setup() {
   process.on('exit', () => fs.rmSync(tmp, { recursive: true, force: true }))
   for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, () => process.exit(130))
   env = { PATH: [path.dirname(process.execPath), process.env.PATH].join(path.delimiter), HOME: tmp }
+  if (await up(`http://127.0.0.1:${PREVIEW_PORT}/`)) throw new CouldNotRun(`port ${PREVIEW_PORT} already answers`)
   spawnSync(process.execPath, ['scripts/ensure-rollup-native.mjs'], { cwd: root, env, stdio: 'ignore' })
   const stop = await serve([], PORT).catch((e) => { throw new CouldNotRun(e.message) })
   browser = await chromium.launch()
